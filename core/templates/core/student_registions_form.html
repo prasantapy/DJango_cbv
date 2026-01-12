@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Students Registions Froms </title>
+    <style>
+        #Btn{
+            
+            color: black;
+
+        }
+        #Btn :hover{
+            background-color: red;
+            cursor: pointer;
+        }
+        body{
+            background-image: url(../../../img/window.webp);
+            background-position: center;
+            background-size: cover;
+            background-color: purple;
+        }
+    </style>
+
+</head>
+<body>
+    <form method="POST">
+        {% csrf_token %}
+        {{  form.as_p }}
+
+        <div id="Btn">
+            <input type="submit" value="Sumit">
+        </div>
+        
+
+    </form>
+</body>
+</html>
